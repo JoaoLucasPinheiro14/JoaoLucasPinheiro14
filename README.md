@@ -31,12 +31,9 @@ __*If you’ve seen this, I’m sorry—it’s high-quality content.*__
 
  # GitHub Statistics
 <div align="center">
-  <img height="180" src="https://vercel.app" />
-  <img height="180" src="https://vercel.app" />
+  <img src="https://githubcard.com" />
 </div>
-<div align="center">
-  <img height="165" src="https://demolab.com" />
-</div>
+
 
  ## Languages & Technologies
 <div align="center">
