@@ -30,8 +30,9 @@ I am passionate about understanding how software works behind the scenes and usi
 __*If you’ve seen this, I’m sorry—it’s high-quality content.*__
 
 ## 📊 GitHub Stats
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=JoaoLucasPinheiro14&theme=radical" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=JoaoLucasPinheiro14&theme=omni" alt="GitHub Streak" />
 </div>
 
  ## Languages & Technologies
