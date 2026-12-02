@@ -12,12 +12,13 @@
 # About me
 Hi! My name is Lucas and I am a programming student at EEEP Maria Carmem Vieira Moreira, a vocational 
 high school where I am currently enrolled in the Systems Development technical course.
+I am passionate about understanding how software works behind the scenes and using technology to solve everyday problems. Studying in a full-time technical environment has taught me discipline, problem-solving, and how to turn theoretical concepts into working code.
 
-"About Me & Studies
+# About Me & Studies
 
-• Current Coursework: Systems Development, with a strong focus on Programming Logic and Artificial Intelligence Logic.
-• Goals: I want to sharpen my technical skills and build real-world projects that turn ideas into practical solutions.
-• Mindset: I am always looking to learn new tools and continuously evolve as a developer.
+- Current Coursework: Systems Development, with a strong focus on Programming Logic and Artificial Intelligence Logic.
+- Goals: I want to sharpen my technical skills and build real-world projects that turn ideas into practical solutions.
+- Mindset: I am always looking to learn new tools and continuously evolve as a developer.
 
 
  Where to find me :
