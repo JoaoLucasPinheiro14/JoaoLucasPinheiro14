@@ -29,15 +29,15 @@ I am passionate about understanding how software works behind the scenes and usi
 
 __*If you’ve seen this, I’m sorry—it’s high-quality content.*__
 
- # GitHub Statistics
+## 📊 GitHub Stats
+
 <div align="center">
-  <a href="https://github.com/SEU-USUARIO">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&langs_count=7&theme=radical"/>
-  </a>
+    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=JoaoLucasPinheiro14&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
 </div>
 
-<br/>
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=JoaoLucasPinheiro14&theme=radical" alt="GitHub Streak" />
+</div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU-USUARIO&theme=radical" alt="GitHub Streak" />
