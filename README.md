@@ -30,19 +30,9 @@ I am passionate about understanding how software works behind the scenes and usi
 __*If you’ve seen this, I’m sorry—it’s high-quality content.*__
 
 ## 📊 GitHub Stats
-
-<div align="center">
-    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=JoaoLucasPinheiro14&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-</div>
-
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=JoaoLucasPinheiro14&theme=radical" alt="GitHub Streak" />
 </div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU-USUARIO&theme=radical" alt="GitHub Streak" />
-</div>
-
 
  ## Languages & Technologies
 <div align="center">
