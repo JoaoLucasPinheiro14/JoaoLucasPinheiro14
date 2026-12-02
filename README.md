@@ -51,7 +51,7 @@ __*If you’ve seen this, I’m sorry—it’s high-quality content.*__
 </div>
 
 <div align="center">
-  ༺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━༻
+  <img src="https://vercel.app" alt="Linha Divisória Roxa" />
 </div>
 
 <div align="center">
