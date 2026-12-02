@@ -10,15 +10,15 @@
 [![Gmail](https://img.shields.io/badge/Gmail-Contato-9333EA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alunocebrac2024jl@gmail.com)
 
 # About me
--  My name is Lucas and I am studying programming.
--  Currently, I focus on Programming Logic and Artificial Intelligence.
--  I am learning and practicing Python, Java, C, and C++.
--  I want to develop my skills and create projects that
-  transform ideas into solutions.
-- I am always looking to learn something new and evolve as a developer.
-   Languages ​​and technologies
+Hi! My name is Lucas and I am a programming student at EEEP Maria Carmem Vieira Moreira, a vocational 
+high school where I am currently enrolled in the Systems Development technical course.
 
-My projects are below; if you need any information, you know how to find me.
+"About Me & Studies
+
+• Current Coursework: Systems Development, with a strong focus on Programming Logic and Artificial Intelligence Logic.
+• Goals: I want to sharpen my technical skills and build real-world projects that turn ideas into practical solutions.
+• Mindset: I am always looking to learn new tools and continuously evolve as a developer.
+
 
  Where to find me :
 
