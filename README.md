@@ -20,6 +20,32 @@ I am passionate about understanding how software works behind the scenes and usi
 - Goals: I want to sharpen my technical skills and build real-world projects that turn ideas into practical solutions.
 - Mindset: I am always looking to learn new tools and continuously evolve as a developer.
 
+# Soft Skills and Hard Skils
+<table>
+  <tr>
+    <td width="50%">
+      <h3> Soft Skills </h3>
+      <ul>
+        <li>Good Communication</li>
+        <li>Teamwork & Collaboration</li>
+        <li>Empathy & Willingness to Help</li>
+        <li>Fast Learner</li>
+        <li>Social Skills</li>
+        <li>Problem-Solving</li>
+      </ul>
+    </td>
+    <td width="50%">
+      <h3> Hard Skills </h3>
+      <ul>
+        <li>Basic Computer Skills (Certified)</li>
+        <li>Software Engineering</li>
+        <li>Basic Mechanical Engineering</li>
+        <li>Basic Electrical Engineering (In Development)</li>
+        <li>Technology Adaptability</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
  Where to find me :
 
